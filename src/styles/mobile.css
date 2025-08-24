@@ -1,0 +1,189 @@
+/* 移动端优化样式 */
+
+/* 基础移动端优化 */
+@media (max-width: 768px) {
+  /* 增大触摸目标 */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 12px;
+  }
+  
+  /* 游戏按钮优化 */
+  .game-button {
+    min-height: 60px;
+    font-size: 1.125rem;
+    padding: 16px 24px;
+    border-radius: 16px;
+    touch-action: manipulation;
+  }
+  
+  /* 汉字显示优化 */
+  .character-display {
+    font-size: 5rem !important;
+    line-height: 1.1;
+    padding: 20px;
+  }
+  
+  /* 选项按钮网格 */
+  .options-grid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  /* 导航优化 */
+  .mobile-nav {
+    padding: 16px;
+    border-radius: 24px 24px 0 0;
+  }
+  
+  .mobile-nav-item {
+    min-height: 60px;
+    min-width: 60px;
+  }
+}
+
+/* 超小屏幕优化 */
+@media (max-width: 480px) {
+  .character-display {
+    font-size: 4rem !important;
+  }
+  
+  .game-button {
+    min-height: 50px;
+    font-size: 1rem;
+    padding: 12px 20px;
+  }
+  
+  .options-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+/* 触摸反馈动画 */
+.touch-feedback {
+  transition: all 0.15s ease;
+}
+
+.touch-feedback:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+/* 横屏优化 */
+@media (orientation: landscape) and (max-height: 600px) {
+  .game-container {
+    padding: 8px;
+  }
+  
+  .character-display {
+    font-size: 3rem !important;
+    margin: 10px 0;
+  }
+  
+  .game-header {
+    margin-bottom: 12px;
+  }
+}
+
+/* 安全区域支持 */
+@supports (padding: max(0px)) {
+  .safe-area-bottom {
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  
+  .safe-area-top {
+    padding-top: max(16px, env(safe-area-inset-top));
+  }
+}
+
+/* 减少动画（低性能设备） */
+@media (prefers-reduced-motion: reduce) {
+  .touch-feedback {
+    transition: none;
+  }
+  
+  .game-transition {
+    animation: none;
+  }
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .game-button {
+    border: 2px solid currentColor;
+  }
+  
+  .card {
+    border: 1px solid #333;
+  }
+}
+
+/* 暗黑模式支持 */
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+  }
+  
+  .game-button {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* 大字体支持 */
+@media (prefers-reduced-data: reduce) {
+  .character-display {
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* iOS Safari 优化 */
+@supports (-webkit-touch-callout: none) {
+  .game-button {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+  }
+  
+  .character-display {
+    -webkit-text-size-adjust: none;
+  }
+}
+
+/* Android Chrome 优化 */
+@media screen and (-webkit-min-device-pixel-ratio: 1) {
+  .game-button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* 触摸优化工具类 */
+.touch-manipulation {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.no-tap-highlight {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.scroll-smooth {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+/* 虚拟键盘优化 */
+@media (max-height: 500px) {
+  .keyboard-adjust {
+    padding-bottom: 0;
+  }
+  
+  .game-content {
+    min-height: auto;
+  }
+}

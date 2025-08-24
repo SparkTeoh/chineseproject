@@ -1,0 +1,132 @@
+{
+  \"name\": \"儿童中文学习应用\",
+  \"short_name\": \"中文学习\",
+  \"description\": \"专为6-7岁儿童设计的中文学习Web应用，通过游戏化和AI技术让汉字学习变得有趣而有效\",
+  \"theme_color\": \"#667eea\",
+  \"background_color\": \"#667eea\",
+  \"display\": \"standalone\",
+  \"orientation\": \"portrait\",
+  \"scope\": \"/\",
+  \"start_url\": \"/\",
+  \"lang\": \"zh-CN\",
+  \"categories\": [\"education\", \"games\", \"kids\"],
+  \"icons\": [
+    {
+      \"src\": \"/icons/icon-72x72.png\",
+      \"sizes\": \"72x72\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-96x96.png\",
+      \"sizes\": \"96x96\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-128x128.png\",
+      \"sizes\": \"128x128\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-144x144.png\",
+      \"sizes\": \"144x144\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-152x152.png\",
+      \"sizes\": \"152x152\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-192x192.png\",
+      \"sizes\": \"192x192\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-384x384.png\",
+      \"sizes\": \"384x384\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    },
+    {
+      \"src\": \"/icons/icon-512x512.png\",
+      \"sizes\": \"512x512\",
+      \"type\": \"image/png\",
+      \"purpose\": \"maskable any\"
+    }
+  ],
+  \"shortcuts\": [
+    {
+      \"name\": \"开始学习\",
+      \"short_name\": \"学习\",
+      \"description\": \"开始汉字学习\",
+      \"url\": \"/lessons\",
+      \"icons\": [
+        {
+          \"src\": \"/icons/icon-96x96.png\",
+          \"sizes\": \"96x96\"
+        }
+      ]
+    },
+    {
+      \"name\": \"趣味游戏\",
+      \"short_name\": \"游戏\",
+      \"description\": \"开始趣味游戏\",
+      \"url\": \"/games\",
+      \"icons\": [
+        {
+          \"src\": \"/icons/icon-96x96.png\",
+          \"sizes\": \"96x96\"
+        }
+      ]
+    },
+    {
+      \"name\": \"学习进度\",
+      \"short_name\": \"进度\",
+      \"description\": \"查看学习进度\",
+      \"url\": \"/progress\",
+      \"icons\": [
+        {
+          \"src\": \"/icons/icon-96x96.png\",
+          \"sizes\": \"96x96\"
+        }
+      ]
+    }
+  ],
+  \"screenshots\": [
+    {
+      \"src\": \"/screenshots/home-narrow.png\",
+      \"sizes\": \"640x1136\",
+      \"type\": \"image/png\",
+      \"form_factor\": \"narrow\",
+      \"label\": \"首页 - 移动端\"
+    },
+    {
+      \"src\": \"/screenshots/games-narrow.png\",
+      \"sizes\": \"640x1136\",
+      \"type\": \"image/png\",
+      \"form_factor\": \"narrow\",
+      \"label\": \"游戏页面 - 移动端\"
+    },
+    {
+      \"src\": \"/screenshots/home-wide.png\",
+      \"sizes\": \"1280x800\",
+      \"type\": \"image/png\",
+      \"form_factor\": \"wide\",
+      \"label\": \"首页 - 桌面端\"
+    }
+  ],
+  \"related_applications\": [],
+  \"prefer_related_applications\": false,
+  \"edge_side_panel\": {
+    \"preferred_width\": 400
+  },
+  \"launch_handler\": {
+    \"client_mode\": \"focus-existing\"
+  }
+}", "original_text": ""}]

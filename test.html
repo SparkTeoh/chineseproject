@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 50px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            color: white;
+            min-height: 100vh;
+        }
+        .test-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            background: white;
+            color: #333;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 儿童中文学习应用 - 测试页面</h1>
+    
+    <div class="test-box">
+        <h2>✅ 基础测试通过</h2>
+        <p>如果您能看到这个页面，说明：</p>
+        <ul>
+            <li>✅ 服务器运行正常</li>
+            <li>✅ HTML 渲染正常</li>
+            <li>✅ CSS 样式正常</li>
+        </ul>
+    </div>
+
+    <div class="test-box">
+        <h2>🔧 JavaScript 测试</h2>
+        <button onclick="testFunction()">点击测试 JavaScript</button>
+        <p id="js-result">等待测试...</p>
+    </div>
+
+    <div class="test-box">
+        <h2>📱 React 应用状态</h2>
+        <p>如果您看到这个静态页面而不是儿童学习应用，说明 React 应用可能有问题。</p>
+        <button onclick="window.location.href='http://localhost:5173/'">返回 React 应用</button>
+    </div>
+
+    <script>
+        function testFunction() {
+            const result = document.getElementById('js-result');
+            result.innerHTML = '✅ JavaScript 运行正常！当前时间: ' + new Date().toLocaleString();
+            result.style.color = '#90EE90';
+            console.log('JavaScript 测试通过');
+        }
+
+        // 自动检测
+        console.log('测试页面加载完成');
+        console.log('当前URL:', window.location.href);
+        console.log('当前时间:', new Date().toLocaleString());
+
+        // 5秒后自动测试JavaScript
+        setTimeout(() => {
+            testFunction();
+        }, 2000);
+    </script>
+</body>
+</html>
